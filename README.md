@@ -1,0 +1,1 @@
+PubChem_compound_text_aspirin_records.sdf
